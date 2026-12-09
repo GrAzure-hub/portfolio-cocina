@@ -3,7 +3,7 @@
 :root {
   font-family: 'DM Sans', sans-serif;
   color: #2c2721;
-  background: #f7f3eb;
+  background: #e8d2ba;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -11,14 +11,14 @@
   font-optical-sizing: auto;
   font-weight: 400;
 
-  --paper: #f7f3eb;
-  --paper-light: #fffdf8;
+  --paper: #e8d2ba;
+  --paper-light: #f3e6d5;
   --ink: #2c2721;
-  --muted: #71695e;
-  --rust: #a64e35;
-  --rust-dark: #793b2b;
+  --muted: #625346;
+  --rust: #89402d;
+  --rust-dark: #6d3021;
   --olive: #5d624b;
-  --line: #ded7ca;
+  --line: #d3bea7;
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'DM Sans', Arial, sans-serif;
 }
@@ -60,7 +60,7 @@ img {
 }
 
 :focus-visible {
-  outline: 3px solid #d88a4d;
+  outline: 3px solid #8e412d;
   outline-offset: 4px;
 }
 
