@@ -1,6 +1,6 @@
 # Portfolio de restaurante
 
-Demo personalizable de un sitio para restaurante, creada con React, TypeScript y Vite. Muestra una carta, opciones de experiencia y un formulario de demostración; no representa un negocio real ni envía datos.
+Demo personalizable de un sitio para restaurante, creada con React, TypeScript y Vite. Muestra una carta, opciones de experiencia y un formulario de demostración; no representa un negocio real. 
 
 ## Desarrollo
 
@@ -24,4 +24,4 @@ npm run build
 - `public/images/`: imágenes optimizadas usadas por la demo.
 - `.github/workflows/deploy.yml`: compilación y publicación automática en GitHub Pages.
 
-Los textos, imágenes, precios y canales de contacto se reemplazan por los datos acordados con cada cliente. La ruta base de Vite está configurada para `/portfolio-cocina/`.
+Los textos, imágenes, precios y canales de contacto se reemplazan por los datos acordados con cada cliente.
